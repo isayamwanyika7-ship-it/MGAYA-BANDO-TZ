@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="sw">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGAYA BANDO TZ - Nunua Bando la Halotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🎯 MGAYA BANDO TZ</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="navigateTo('home')" class="nav-link active">Nyumbani</a></li>
+                <li><a href="#" onclick="navigateTo('about')" class="nav-link">Kuhusu Sisi</a></li>
+                <li><a href="#" onclick="navigateTo('services')" class="nav-link">Huduma</a></li>
+                <li><a href="#" onclick="navigateTo('bundles')" class="nav-link">Nunua Bando</a></li>
+                <li><a href="#" onclick="navigateTo('login')" class="nav-link login-btn">Ingia</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <h2>Karibu Uwanjani!</h2>
+                <p>Nunua bando la Halotel kwa bei nzuri na haraka</p>
+                <button class="cta-btn" onclick="navigateTo('bundles')">Anza Kununua</button>
+            </div>
+            <div class="hero-image">
+                <div class="phone-icon">📱</div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Haraka</h3>
+                <p>Pata kiwango chako mara moja baada ya kulipa</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💯</div>
+                <h3>Salama</h3>
+                <p>Malipo salama na yenye kuzuia samaasa</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎁</div>
+                <h3>Nzuri</h3>
+                <p>Bei nzuri sana kwenye kila kifurushi</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🆘</div>
+                <h3>Msaada</h3>
+                <p>Tunako timu inayotumiwa kutumiwa kwa swali</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Page -->
+    <section id="about" class="page">
+        <div class="section-container">
+            <h2>Kuhusu MGAYA BANDO TZ</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Sisi ni jumla ya makamata yenye dhamira ya kupatanisha wateja wetu na kiwango
+                        cha mtandao wa Halotel kwa bei nzuri sana na kwa haraka.
+                    </p>
+                    <p>
+                        Kampeni yetu ina mwaliko wa kutengeneza uzaji bando kuwa rahisi, salama na
+                        wenye kufunika mahitaji yote ya mteja.
+                    </p>
+                    <p>
+                        Tangu mwenendo, tunajitafakari kuwa tunafanya kazi nzuri kwa kugawa kiwango
+                        cha hali nzuri na kwa bei.
+                    </p>
+                </div>
+                <div class="about-box">
+                    <h3>Kwa Nini Tunachaguliwa?</h3>
+                    <ul>
+                        <li>✓ Bei nzuri zaidi</li>
+                        <li>✓ Malipo haraka</li>
+                        <li>✓ Huduma juu</li>
+                        <li>✓ Uwazi kamili</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Page -->
+    <section id="services" class="page">
+        <div class="section-container">
+            <h2>Huduma Zetu</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>📦 Bando za Data</h3>
+                    <p>Tunakupatia bando za data za Halotel kwa viwango vya 10GB hadi 50GB</p>
+                </div>
+                <div class="service-item">
+                    <h3>💳 Malipo Rahisi</h3>
+                    <p>Lipa kwa simu yako mwenyewe kupitia M-Pesa au kwa kupigia simu</p>
+                </div>
+                <div class="service-item">
+                    <h3>⏱️ Wakati wa Mwezi Mzima</h3>
+                    <p>Bando zote zinadumu ndani ya mwezi mzima bila kumkosa</p>
+                </div>
+                <div class="service-item">
+                    <h3>🔒 Salama</h3>
+                    <p>Mpango yako salama kwa kila hatua ya kununua</p>
+                </div>
+                <div class="service-item">
+                    <h3>📞 Kusimama Karibu</h3>
+                    <p>Timu yetu inatumiwa kulipisha maswali kwa saa 24/7</p>
+                </div>
+                <div class="service-item">
+                    <h3>⚙️ Kuandika Haraka</h3>
+                    <p>Akaunti yako haiitaji kuiandika kwa kubaini</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bundles Page -->
+    <section id="bundles" class="page">
+        <div class="section-container">
+            <h2>Chagua Kifurushi Chako</h2>
+            <p class="bundles-subtitle">Bando zote zinadumu kwa mwezi mzima kamili</p>
+
+            <div class="bundles-grid">
+                <div class="bundle-card" onclick="selectBundle(1, '10GB', 85000)">
+                    <div class="bundle-header">
+                        <h3>10GB</h3>
+                        <p class="bundle-price">85,00/= TSH</p>
+                    </div>
+                    <div class="bundle-duration">Mwezi Mzima</div>
+                    <button class="select-btn">Chagua</button>
+                </div>
+
+                <div class="bundle-card" onclick="selectBundle(2, '15GB', 130000)">
+                    <div class="bundle-header">
+                        <h3>15GB</h3>
+                        <p class="bundle-price">130,00/= TSH</p>
+                    </div>
+                    <div class="bundle-duration">Mwezi Mzima</div>
+                    <button class="select-btn">Chagua</button>
+                </div>
+
+                <div class="bundle-card" onclick="selectBundle(3, '20GB', 170000)">
+                    <div class="bundle-header">
+                        <h3>20GB</h3>
+                        <p class="bundle-price">170,00/= TSH</p>
+                    </div>
+                    <div class="bundle-duration">Mwezi Mzima</div>
+                    <button class="select-btn">Chagua</button>
+                </div>
+
+                <div class="bundle-card" onclick="selectBundle(4, '25GB', 200000)">
+                    <div class="bundle-header">
+                        <h3>25GB</h3>
+                        <p class="bundle-price">200,00/= TSH</p>
+                    </div>
+                    <div class="bundle-duration">Mwezi Mzima</div>
+                    <button class="select-btn">Chagua</button>
+                </div>
+
+                <div class="bundle-card" onclick="selectBundle(5, '30GB', 250000)">
+                    <div class="bundle-header">
+                        <h3>30GB</h3>
+                        <p class="bundle-price">25,000/= TSH</p>
+                    </div>
+                    <div class="bundle-duration">Mwezi Mzima</div>
+                    <button class="select-btn">Chagua</button>
+                </div>
+
+                <div class="bundle-card" onclick="selectBundle(6, '50GB', 400000)">
+                    <div class="bundle-header">
+                        <h3>50GB</h3>
+                        <p class="bundle-price">40,000/= TSH</p>
+                    </div>
+                    <div class="bundle-duration">Mwezi Mzima</div>
+                    <button class="select-btn">Chagua</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout/Payment Page -->
+    <section id="checkout" class="page">
+        <div class="section-container checkout-container">
+            <h2>Muhtasari wa Oda</h2>
+
+            <div class="checkout-content">
+                <div class="order-summary">
+                    <h3>Oda Yako</h3>
+                    <div class="summary-item">
+                        <span>Kifurushi:</span>
+                        <span id="order-bundle">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Bei:</span>
+                        <span id="order-price">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Muda:</span>
+                        <span>Mwezi Mzima</span>
+                    </div>
+                    <hr>
+                    <div class="summary-item total">
+                        <span>Jumla:</span>
+                        <span id="order-total">-</span>
+                    </div>
+                </div>
+
+                <div class="payment-section">
+                    <h3>Maelezo ya Malipo</h3>
+
+                    <div class="payment-info">
+                        <h4>Tuma Pesa Kwa:</h4>
+                        <p class="payment-number">📱 <strong>0621702897</strong></p>
+                        <p class="payment-name">Jina: <strong>Jofrey Romanus Mgaya</strong></p>
+                    </div>
+
+                    <div class="payment-instructions">
+                        <h4>Jinsi ya Kulipa:</h4>
+                        <ol>
+                            <li>Nenda kwenye M-Pesa</li>
+                            <li>Chagua "Send Money" au "Tuma Pesa"</li>
+                            <li>Ingiza namba: <strong>0621702897</strong></li>
+                            <li>Ingiza kiasi: <span id="payment-amount">-</span></li>
+                            <li>Sukuma "Send" au "Tuma"</li>
+                            <li>Ingiza PIN yako</li>
+                        </ol>
+                    </div>
+
+                    <button class="pay-btn" onclick="processPayment()">Nilimelipa - Endelea</button>
+                    <button class="cancel-btn" onclick="navigateTo('bundles')">Radd</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processing Page -->
+    <section id="processing" class="page">
+        <div class="processing-container">
+            <div class="processing-animation">
+                <div class="spinner"></div>
+                <h2>MGAYA BANDO TZ Inatumia...</h2>
+                <p>Tunakupea salio lako ndani ya sekunde chache</p>
+                <div class="message-box">
+                    <p>
+                        🔄 <strong>MGAYA BANDO TZ</strong> yupo kwenye process ya kukuwekea salio lako.
+                        <br><br>
+                        Karibu subiri kidogo mteja wetu tunakupena na tunakujali! ❤️
+                    </p>
+                </div>
+                <div class="processing-details" id="processing-details"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login/Register Page -->
+    <section id="login" class="page">
+        <div class="auth-container">
+            <div class="auth-box">
+                <h2>Karibu MGAYA BANDO TZ</h2>
+
+                <div class="auth-tabs">
+                    <button class="auth-tab active" onclick="switchAuthTab('signin')">Ingia</button>
+                    <button class="auth-tab" onclick="switchAuthTab('signup')">Jisajili</button>
+                </div>
+
+                <!-- Sign In Form -->
+                <form id="signin-form" class="auth-form active">
+                    <div class="form-group">
+                        <label>Barua Pepe au Namba</label>
+                        <input type="text" placeholder="Ingiza barua pepe au namba yako" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Nenosiri</label>
+                        <input type="password" placeholder="Ingiza nenosiri lako" required>
+                    </div>
+                    <button type="submit" class="auth-btn">Ingia</button>
+                    <p class="auth-link">Umesahau nenosiri? <a href="#">Seti Upya</a></p>
+                </form>
+
+                <!-- Sign Up Form -->
+                <form id="signup-form" class="auth-form">
+                    <div class="form-group">
+                        <label>Jina Kamili</label>
+                        <input type="text" placeholder="Ingiza jina lako kamili" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Namba ya Simu</label>
+                        <input type="tel" placeholder="Ingiza namba ya simu" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Barua Pepe</label>
+                        <input type="email" placeholder="Ingiza barua pepe yako" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Nenosiri</label>
+                        <input type="password" placeholder="Tengeneza nenosiri" required>
+                    </div>
+                    <button type="submit" class="auth-btn">Jisajili</button>
+                    <p class="auth-link">Una akaunti tayari? <a href="#" onclick="switchAuthTab('signin')">Ingia</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>MGAYA BANDO TZ</h4>
+                <p>Kupatanisha wateja wenye huduma nzuri</p>
+            </div>
+            <div class="footer-section">
+                <h4>Haraka Haraka</h4>
+                <ul>
+                    <li><a href="#" onclick="navigateTo('home')">Nyumbani</a></li>
+                    <li><a href="#" onclick="navigateTo('bundles')">Bando</a></li>
+                    <li><a href="#" onclick="navigateTo('about')">Kuhusu</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Wasiliana Nasi</h4>
+                <p>📱 Simu: 0621702897</p>
+                <p>👤 Jofrey Romanus Mgaya</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MGAYA BANDO TZ. Haki zote zinakumatiliwa.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
